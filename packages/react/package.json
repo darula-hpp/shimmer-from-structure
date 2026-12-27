@@ -47,6 +47,7 @@
     "url": "git+https://github.com/darula-hpp/shimmer-from-structure.git",
     "directory": "packages/react"
   },
+  "homepage": "https://shimmer-from-structure.vercel.app",
   "author": "Olebogeng Mbedzi",
   "license": "MIT"
 }

@@ -1,9 +1,10 @@
 import type { Metadata } from 'next';
+import { SITE_URL } from '@/lib/site';
 import { ThemeProvider } from './components/ThemeProvider';
 import './globals.css';
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://shimmer-from-structure-docs.vercel.app'),
+  metadataBase: new URL(SITE_URL),
 
   title: {
     default: 'Shimmer From Structure',
@@ -34,7 +35,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Shimmer From Structure',
     description: 'Structure-aware skeleton loader that mirrors your UI at runtime.',
-    url: 'https://shimmer-from-structure-docs.vercel.app',
+    url: SITE_URL,
     siteName: 'Shimmer From Structure',
     images: [
       {
@@ -68,7 +69,7 @@ export const metadata: Metadata = {
   },
 
   alternates: {
-    canonical: 'https://shimmer-from-structure-docs.vercel.app',
+    canonical: SITE_URL,
   },
 
   category: 'technology',
