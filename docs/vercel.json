@@ -1,0 +1,15 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "shimmer-from-structure-docs.vercel.app"
+        }
+      ],
+      "destination": "https://shimmer-from-structure.vercel.app/:path*",
+      "permanent": true
+    }
+  ]
+}
